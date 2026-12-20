@@ -183,7 +183,7 @@ export default function LegalPage() {
                 en el menor tiempo posible.
               </p>
               <p className="text-white font-semibold">
-                Correo de contacto: <a href="mailto:contact@derkyu.lol" className="hover:text-white/80 transition-colors">contact@derkyu.lol</a>
+                Correo de contacto: <a href="mailto:contact@derkyu.com" className="hover:text-white/80 transition-colors">contact@derkyu.com</a>
               </p>
               <p className="text-white/40 text-sm italic">
                 Este proyecto se desarrolla con el máximo respeto hacia Rōnin FC, sus jugadores, staff y todas las partes involucradas.
